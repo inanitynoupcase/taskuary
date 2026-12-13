@@ -4,7 +4,7 @@ Every card the gallery draws (`website/browser/card-gallery.mjs`), shot on maste
 side by side - before on the left, after on the right (`website/browser/card-pairs.py`). Then each action card's press: before it, after it,
 a press that failed and his no, wide (1440 px), on a phone (430 px) and in the dark. Demo world, invented people.
 
-Shot on commit 99eca4c.
+Shot on commit 99eca4c; the question cards again on 75e0d76.
 
 ## Every kind, before | after
 
@@ -112,5 +112,4 @@ between frames. [email sent](rec/email-press.png) · [email failed](rec/email-fa
 
 The heights measured in every painted frame, per kind and settle, wide / phone / dark: an ordinary action card keeps its height through his
 press and his no at every width (a failure grows by its reason, by design). Known exceptions: a card beside the browser pane follows the chat's
-width when the pane folds at the press (handover, form); a bulk card's rows open and close at his own Hide/Open; on a phone a dismissed
-question's "No answer" can wrap its question one line longer.
+width when the pane folds at the press (handover, form); a bulk card's rows open and close at his own Hide/Open.
