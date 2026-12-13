@@ -262,3 +262,9 @@ html[data-theme="dark"] .tq-tk-main.tq-tk-post :is([data-tq-act-image], [data-tq
 .tq-tk-stub .tq-attach-chip > span + span { margin-left: 4px; }
 .tq-tk-stub .tq-attach-chip > .MuiIconButton-root { display: inline-flex; vertical-align: middle; }
 .tq-tk-stub .tq-attach-chip > .MuiIconButton-root { height: 18px; margin-top: -2px; }
+/* ...a question card's chip says what came of it (Dismissed, Set aside): the question's line takes no "No answer" of its own, which rewrapped a
+   24px question on a phone (+30 px) */
+.tq-qc [data-tq-ask-question] > [data-tq-ask-answer] { display: none; }
+/* ...and on a phone a free question's line keeps the two lines its "type your answer" hint takes, so "No answer" settles in the same room */
+.tq-turn-frame.tq-qc { container: tq-tk / inline-size; }
+@container tq-tk (max-width: 560px) { .tq-qc [data-tq-ask-box-hint] { min-height: 3em; } }
