@@ -258,6 +258,7 @@ html[data-theme="dark"] .tq-tk-main.tq-tk-post :is([data-tq-act-image], [data-tq
   .tq-tk-row { column-gap: 8px; }
 }
 /* ...an attachment on the stub reads as one run: its name, then its size and its remove, wrapping as words do */
-.tq-tk-stub .tq-attach-chip.tq-attach-chip { display: block; }
+.tq-tk-stub .tq-attach-chip.tq-attach-chip { display: block; line-height: 20px; }
 .tq-tk-stub .tq-attach-chip > span + span { margin-left: 4px; }
 .tq-tk-stub .tq-attach-chip > .MuiIconButton-root { display: inline-flex; vertical-align: middle; }
+.tq-tk-stub .tq-attach-chip > .MuiIconButton-root { height: 18px; margin-top: -2px; }
